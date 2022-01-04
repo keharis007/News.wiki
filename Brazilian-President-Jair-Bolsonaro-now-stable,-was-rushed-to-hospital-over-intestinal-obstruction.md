@@ -1,0 +1,9 @@
+Brazilian President [**Jair Bolsonaro**](https://browser.geekbench.com/user/387784) become taken to a Sao Paulo health center for exams early Monday after experiencing stomach discomfort, the authorities stated in a declaration.
+
+The health center wherein he become admitted, Vila Nova Star, stated in a declaration the president had an intestinal obstruction and become in solid condition. Bolsonaro is "doing well" and similarly statistics might be supplied later, in keeping with the authorities's declaration.
+
+Bolsonaro published a image of himself on Twitter withinside the health center bed, giving a thumbs up. He wrote that extra exams might be completed for a probable surgical procedure.
+Bolsonaro, 66, has skilled a chain of scientific troubles seeing that he become stabbed withinside the stomach at the marketing campaign path in 2018. At the time, the president become operated on with the aid of using Dr. Antonio Luiz Macedo, whose crew is overseeing his remedy in [**Sao Paulo**](https://hr.pecom.ru/bitrix/rk.php?goto=https://yourstorybuzz.com/). Television community Globo suggested Macedo himself become on excursion withinside the Bahamas and looking forward to a flight again to Sao Paulo.
+
+The president become admitted to health center in July for every other intestinal obstruction, following days wherein he seemed to warfare with talking at instances and stated he suffered from hiccups that might pass uninterrupted for days. At the time, he did not require surgical procedure to recover.
+Bolsonaro have been on excursion in southern Brazil, and has no public appearances scheduled on Monday.
