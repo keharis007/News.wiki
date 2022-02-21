@@ -7,7 +7,7 @@ Julie and Rupert Wills, touring Windsor to the west of London, stated they cheri
 
 For 19-year-antique Gerard Smith, the information had come as a shock. "Everyone loves her," he stated. "She can not do incorrect to anyone. She's been there my entire lifetime and the lifetime of just about everyone. It's unhappy to hear. Hopefully she makes it through."
 
-British Prime Minister [**Boris Johnson **](http://www.astro.wisc.edu/?URL=inewstelegraph.com/)led the respectable response, pronouncing he changed into certain he spoke for the kingdom whilst he wanted the queen a speedy recuperation and a speedy go back to colourful right health.
+British Prime Minister [**Boris Johnson**](http://www.astro.wisc.edu/?URL=inewstelegraph.com/) led the respectable response, pronouncing he changed into certain he spoke for the kingdom whilst he wanted the queen a speedy recuperation and a speedy go back to colourful right health.
 
 Opposition chief Keir Starmer stated: "Get nicely quickly Ma'am." Many different politicians genuinely tweeted "God Save The Queen".
 The US Embassy in London despatched exceptional needs. The leader minister of Gibraltar, Fabian Picardo, defined the queen as "a rock" in connection with the British territory's landscape.
