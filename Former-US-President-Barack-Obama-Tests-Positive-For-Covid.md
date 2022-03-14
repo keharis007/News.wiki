@@ -1,0 +1,10 @@
+[**Barack Obama**](https://www.spreaker.com/user/14636634) has examined superb for a slight case of Covid-19, the previous US president stated on his Twitter account Sunday.
+"I've had a scratchy throat for a pair days, however am feeling satisfactory otherwise," Obama tweeted, including that his wife, former first female Michelle Obama, has to date examined negative.
+"Michelle and I are thankful to be vaccinated and boosted," he wrote.
+Obama, plus fellow former presidents Jimmy Carter, George W. Bush, Bill Clinton -- and the previous first ladies -- seemed collectively in a one-minute video launched final March, endorsing americaA vaccination marketing campaign and sharing what they ignored approximately pre-pandemic life.
+"This vaccine approach hope," Obama stated withinside the video. "It will defend you and people you adore from this risky and lethal disease."
+In August, Obama scaled lower back his sixtieth birthday celebrations because of the unfold of the Delta version of the coronavirus.
+Conservative political combatants had lashed out at the previous president for making plans to host an outside party -- wherein attendees had been required to be vaccinated -- that have been anticipated to attract masses of visitors after Democrats had criticized Donald Trump's management for organizing numerous maskless activities on the White House.
+Obama reiterated his aid for the vaccine in his tweet Sunday, pronouncing his personal superb take a look at was "a reminder to get vaccinated if you have not already, while instances pass down."
+Despite a vocal anti-vaccination constituency withinside the country, americaA Centers for Disease Control and Prevention (CDC) say extra than eighty percentage of every body a while 5 and older withinside the United States have had at the least one [**Covid-19**](http://clink.nifty.com/r/news/fj_golf/?http://geekanerdblog.com/) vaccine dose.
+US every day case counts have fallen off sharply, consistent with the (CDC), with a mean of round 35,000 instances consistent with day in mid-March as compared to a top of a mean of 810,000 instances consistent with day in mid-January.
